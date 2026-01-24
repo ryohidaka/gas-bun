@@ -7,6 +7,7 @@
 import { cancel, intro, outro } from '@clack/prompts'
 import { buildCommand } from './cli/build'
 import { createCommand } from './cli/create'
+import { pushCommand } from './cli/push'
 
 /**
  * Parse CLI arguments
@@ -35,6 +36,12 @@ async function main() {
 				intro('🔨 Building project')
 				await buildCommand()
 				outro('✨ Build complete')
+				break
+
+			case 'push':
+				intro('📤 Pushing to Apps Script')
+				await pushCommand()
+				outro('✨ Push complete')
 				break
 
 			default:

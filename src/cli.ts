@@ -8,6 +8,7 @@ import { cancel, intro, outro } from '@clack/prompts'
 import { buildCommand } from './cli/build'
 import { createCommand } from './cli/create'
 import { deployCommand } from './cli/deploy'
+import { openCommand } from './cli/open'
 import { pushCommand } from './cli/push'
 
 /**
@@ -49,6 +50,10 @@ async function main() {
 				intro('🚀 Deploying to Apps Script')
 				await deployCommand()
 				outro('✨ Deploy complete')
+				break
+
+			case 'open':
+				await openCommand()
 				break
 
 			default:

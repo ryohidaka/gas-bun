@@ -28,7 +28,8 @@
 		"test:coverage": "bun test --coverage",
 		"test:watch": "bun test --watch",
 		"type-check": "tsc --noEmit",
-		"cli:create": "bun run src/cli.ts create"
+		"cli:create": "bun run src/cli.ts create",
+		"cli:build": "bun run src/cli.ts build"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.3.11",

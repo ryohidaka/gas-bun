@@ -4,7 +4,8 @@
  * CLI entry point for gas-bun
  */
 
-import { cancel } from '@clack/prompts'
+import { cancel, intro, outro } from '@clack/prompts'
+import { buildCommand } from './cli/build'
 import { createCommand } from './cli/create'
 
 /**
@@ -28,6 +29,12 @@ async function main() {
 		switch (command) {
 			case 'create':
 				await createCommand()
+				break
+
+			case 'build':
+				intro('🔨 Building project')
+				await buildCommand()
+				outro('✨ Build complete')
 				break
 
 			default:

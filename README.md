@@ -1,3 +1,7 @@
+<p align="center">
+	<img src="/assets/logo.svg" alt="Logo" />
+</p>
+
 # gas-bun
 
 Modern build tool for Google Apps Script development with Bun

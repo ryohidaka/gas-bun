@@ -4,6 +4,8 @@
 
 # gas-bun
 
+[![Built with Bun](https://img.shields.io/badge/Built_with-Bun-fbf0df?logo=bun&labelColor=212121)](https://bun.com)
+
 Modern build tool for Google Apps Script development with Bun
 
 ## Features

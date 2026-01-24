@@ -30,7 +30,8 @@
 		"type-check": "tsc --noEmit",
 		"cli:create": "bun run src/cli.ts create",
 		"cli:build": "bun run src/cli.ts build",
-		"cli:push": "bun run src/cli.ts push"
+		"cli:push": "bun run src/cli.ts push",
+		"cli:deploy": "bun run src/cli.ts deploy"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.3.11",

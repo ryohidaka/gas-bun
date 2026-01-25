@@ -6,6 +6,7 @@
 
 [![Built with Bun](https://img.shields.io/badge/Built_with-Bun-fbf0df?logo=bun&labelColor=212121)](https://bun.com)
 [![CI](https://github.com/ryohidaka/gas-bun/actions/workflows/ci.yml/badge.svg)](https://github.com/ryohidaka/gas-bun/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 Modern build tool for Google Apps Script development with Bun
 

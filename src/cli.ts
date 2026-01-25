@@ -5,6 +5,7 @@
  */
 
 import { cancel, intro, outro } from '@clack/prompts'
+import { renderFilled } from 'oh-my-logo'
 import { buildCommand } from './cli/build'
 import { createCommand } from './cli/create'
 import { deployCommand } from './cli/deploy'
@@ -25,6 +26,11 @@ function parseArgs() {
  * Main CLI handler
  */
 async function main() {
+	await renderFilled('gas-bun', {
+		palette: 'sunset',
+		font: 'block',
+	})
+
 	const { command } = parseArgs()
 
 	// Execute command

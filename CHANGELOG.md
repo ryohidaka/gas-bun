@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/ryohidaka/gas-bun/compare/v0.1.0...v0.1.1) (2026-01-26)
+
+
+### Bug Fixes
+
+* change giget from dev dependencies to dependencies ([5823259](https://github.com/ryohidaka/gas-bun/commit/58232596fd568ae2fe1c46066165b1eb6cc1b415))
+
 ## 0.1.0 (2026-01-26)
 
 

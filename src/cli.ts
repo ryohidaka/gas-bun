@@ -1,0 +1,49 @@
+#!/usr/bin/env bun
+
+/**
+ * CLI entry point for gas-bun
+ */
+
+import { cancel } from '@clack/prompts'
+import { createCommand } from './cli/create'
+
+/**
+ * Parse CLI arguments
+ */
+function parseArgs() {
+	const args = process.argv.slice(2)
+	return {
+		command: args[0],
+	}
+}
+
+/**
+ * Main CLI handler
+ */
+async function main() {
+	const { command } = parseArgs()
+
+	// Execute command
+	try {
+		switch (command) {
+			case 'create':
+				await createCommand()
+				break
+
+			default:
+				console.log('Usage: gas-bun <command>')
+				console.log('\nCommands:')
+				console.log('  create       Create new project from template')
+				console.log('  build        Build TypeScript to GAS')
+				console.log('  push         Build and push to Apps Script')
+				console.log('  deploy       Build and deploy to Apps Script')
+				console.log('  open         Open Apps Script project in browser')
+				process.exit(1)
+		}
+	} catch (error) {
+		cancel(`Error: ${error instanceof Error ? error.message : String(error)}`)
+		process.exit(1)
+	}
+}
+
+main()

@@ -1,6 +1,6 @@
 {
 	"name": "gas-bun",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Modern build tool for Google Apps Script development with Bun",
 	"keywords": [
 		"bun",

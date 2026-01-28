@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/ryohidaka/gas-bun/compare/v0.1.1...v0.1.2) (2026-01-28)
+
+
+### Bug Fixes
+
+* remove src-dir option from build cli ([8963c26](https://github.com/ryohidaka/gas-bun/commit/8963c26b62481000bcfe217f6e9496be7836e0f7))
+
 ## [0.1.1](https://github.com/ryohidaka/gas-bun/compare/v0.1.0...v0.1.1) (2026-01-26)
 
 
